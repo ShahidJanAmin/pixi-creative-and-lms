@@ -1,7 +1,13 @@
-import type { NextConfig } from "next";
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: 'standalone',
 
-const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    domains: ['pixigroup.co'], // Fixed domain
+    unoptimized: true,
+  },
+
+  reactStrictMode: true,
 };
 
 export default nextConfig;
